@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T14:16:04Z",
+  "updated_at": "2026-11-29T14:19:11Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 412
+        "count": 411
       },
       "models": [
         {
@@ -538,8 +538,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.2",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.62,
-            "completion_per_mtok": 2.42,
+            "prompt_per_mtok": 0.007,
+            "completion_per_mtok": 6.8,
             "curated_upstream": true
           }
         },
@@ -2216,17 +2216,6 @@
           }
         },
         {
-          "id": "moonshotai/kimi-k2",
-          "description": "",
-          "metadata": {
-            "name": "MoonshotAI: Kimi K2 0711",
-            "context_length": 131072,
-            "prompt_per_mtok": 0.57,
-            "completion_per_mtok": 2.3,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "moonshotai/kimi-k2-0905",
           "description": "",
           "metadata": {
@@ -2276,8 +2265,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi K3.1 Pro",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.2403,
-            "completion_per_mtok": 8.4023,
+            "prompt_per_mtok": 0.253,
+            "completion_per_mtok": 8.8,
             "curated_upstream": false
           }
         },
@@ -2365,7 +2354,7 @@
             "name": "NVIDIA: Nemotron 3 Ultra",
             "context_length": 262144,
             "prompt_per_mtok": 0.5,
-            "completion_per_mtok": 2.2,
+            "completion_per_mtok": 2.15,
             "curated_upstream": false
           }
         },
@@ -3277,8 +3266,8 @@
           "metadata": {
             "name": "OpenAI: gpt-oss-20b",
             "context_length": 131072,
-            "prompt_per_mtok": 0.03,
-            "completion_per_mtok": 0.13,
+            "prompt_per_mtok": 0.075,
+            "completion_per_mtok": 0.3,
             "curated_upstream": false
           }
         },
@@ -3673,8 +3662,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.5-9B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.085,
-            "completion_per_mtok": 0.125,
+            "prompt_per_mtok": 0.081,
+            "completion_per_mtok": 0.119,
             "curated_upstream": false
           }
         },
