@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T14:19:11Z",
+  "updated_at": "2026-11-30T16:59:51Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 411
+        "count": 409
       },
       "models": [
         {
@@ -405,8 +405,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0423",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.89,
-            "completion_per_mtok": 1.5069,
+            "prompt_per_mtok": 0.7859,
+            "completion_per_mtok": 1.5687,
             "curated_upstream": true
           }
         },
@@ -516,8 +516,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.3 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 0.5,
+            "prompt_per_mtok": 0.0356,
+            "completion_per_mtok": 0.0815,
             "curated_upstream": true
           }
         },
@@ -582,8 +582,8 @@
           "metadata": {
             "name": "Tencent: Hy4 preview",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.834,
-            "completion_per_mtok": 2.501,
+            "prompt_per_mtok": 0.7506,
+            "completion_per_mtok": 2.2509,
             "curated_upstream": true
           }
         },
@@ -593,8 +593,8 @@
           "metadata": {
             "name": "Tencent: Hy3",
             "context_length": 262144,
-            "prompt_per_mtok": 0.132,
-            "completion_per_mtok": 0.528,
+            "prompt_per_mtok": 0.0825,
+            "completion_per_mtok": 0.33,
             "curated_upstream": true
           }
         },
@@ -1649,8 +1649,8 @@
           "metadata": {
             "name": "Google: Gemma 4 26B A4B ",
             "context_length": 262144,
-            "prompt_per_mtok": 0.0675,
-            "completion_per_mtok": 0.225,
+            "prompt_per_mtok": 0.09,
+            "completion_per_mtok": 0.3,
             "curated_upstream": false
           }
         },
@@ -1717,17 +1717,6 @@
             "context_length": 131072,
             "prompt_per_mtok": 0.06,
             "completion_per_mtok": 0.18,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "inclusionai/ling-3.0-tiny",
-          "description": "",
-          "metadata": {
-            "name": "inclusionAI: Ling 3.0 Tiny",
-            "context_length": 262144,
-            "prompt_per_mtok": 0.015,
-            "completion_per_mtok": 0.045,
             "curated_upstream": false
           }
         },
@@ -1957,8 +1946,8 @@
           "metadata": {
             "name": "MiniMax: MiniMax M3.1 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 0.6,
+            "prompt_per_mtok": 0.075,
+            "completion_per_mtok": 0.3,
             "curated_upstream": false
           }
         },
@@ -2254,8 +2243,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi K2.7 Code",
             "context_length": 262144,
-            "prompt_per_mtok": 0.6,
-            "completion_per_mtok": 3.0,
+            "prompt_per_mtok": 0.63,
+            "completion_per_mtok": 3.5,
             "curated_upstream": false
           }
         },
@@ -2304,28 +2293,6 @@
           }
         },
         {
-          "id": "nex-agi/nex-n2.5-pro",
-          "description": "",
-          "metadata": {
-            "name": "Nex AGI: Nex-N2.5-Pro",
-            "context_length": 262144,
-            "prompt_per_mtok": 0.075,
-            "completion_per_mtok": 0.25,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "nex-agi/nex-n2.6",
-          "description": "",
-          "metadata": {
-            "name": "Nex AGI: Nex-N2.6",
-            "context_length": 262144,
-            "prompt_per_mtok": 0.12,
-            "completion_per_mtok": 0.4,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "nvidia/nemotron-3-nano-30b-a3b",
           "description": "",
           "metadata": {
@@ -2364,7 +2331,7 @@
           "metadata": {
             "name": "NVIDIA: Nemotron 3.5 Lightning",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.05,
+            "prompt_per_mtok": 0.07,
             "completion_per_mtok": 0.2,
             "curated_upstream": false
           }
@@ -3662,8 +3629,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.5-9B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.081,
-            "completion_per_mtok": 0.119,
+            "prompt_per_mtok": 0.079,
+            "completion_per_mtok": 0.116,
             "curated_upstream": false
           }
         },
@@ -3965,11 +3932,22 @@
           }
         },
         {
+          "id": "stepfun/step-5",
+          "description": "",
+          "metadata": {
+            "name": "StepFun: Step 5",
+            "context_length": 1000000,
+            "prompt_per_mtok": 1.0,
+            "completion_per_mtok": 2.7,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "stepfun/step-5-preview",
           "description": "",
           "metadata": {
             "name": "StepFun: Step 5 Preview",
-            "context_length": 1000000,
+            "context_length": 262144,
             "prompt_per_mtok": 1.0,
             "completion_per_mtok": 2.7,
             "curated_upstream": false
@@ -3992,8 +3970,8 @@
           "metadata": {
             "name": "Tencent: Hy4 flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.035,
-            "completion_per_mtok": 0.1405,
+            "prompt_per_mtok": 0.07,
+            "completion_per_mtok": 0.281,
             "curated_upstream": false
           }
         },
@@ -4223,8 +4201,8 @@
           "metadata": {
             "name": "Z.ai: GLM 4.7",
             "context_length": 204800,
-            "prompt_per_mtok": 0.6,
-            "completion_per_mtok": 2.2,
+            "prompt_per_mtok": 0.4,
+            "completion_per_mtok": 1.75,
             "curated_upstream": false
           }
         },
@@ -4269,17 +4247,6 @@
             "context_length": 204800,
             "prompt_per_mtok": 1.4,
             "completion_per_mtok": 4.4,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "z-ai/glm-5.2:batch",
-          "description": "",
-          "metadata": {
-            "name": "Z.ai: GLM 5.2 (batch)",
-            "context_length": 1048576,
-            "prompt_per_mtok": 0.322,
-            "completion_per_mtok": 0.989,
             "curated_upstream": false
           }
         },
@@ -4449,6 +4416,17 @@
           }
         },
         {
+          "id": "~moonshotai/kimi-pro-latest",
+          "description": "",
+          "metadata": {
+            "name": "MoonshotAI: Kimi Pro Latest",
+            "context_length": 1048576,
+            "prompt_per_mtok": 0.2403,
+            "completion_per_mtok": 8.1523,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "~openai/gpt-astra-latest",
           "description": "",
           "metadata": {
@@ -4531,8 +4509,8 @@
           "metadata": {
             "name": "Z.ai: GLM Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.0699,
-            "completion_per_mtok": 1.4,
+            "prompt_per_mtok": 0.0698,
+            "completion_per_mtok": 1.32,
             "curated_upstream": false
           }
         }
