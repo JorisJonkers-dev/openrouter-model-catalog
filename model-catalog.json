@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T14:26:19Z",
+  "updated_at": "2026-12-06T14:28:23Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 416
+        "count": 408
       },
       "models": [
         {
@@ -1077,8 +1077,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V3",
             "context_length": 163840,
-            "prompt_per_mtok": 0.2574,
-            "completion_per_mtok": 1.0287,
+            "prompt_per_mtok": 0.32,
+            "completion_per_mtok": 0.89,
             "curated_upstream": false
           }
         },
@@ -1165,8 +1165,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Flash 0731",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.0458,
-            "completion_per_mtok": 0.27,
+            "prompt_per_mtok": 0.06,
+            "completion_per_mtok": 0.18,
             "curated_upstream": false
           }
         },
@@ -1908,17 +1908,6 @@
           }
         },
         {
-          "id": "mistralai/devstral-2512",
-          "description": "",
-          "metadata": {
-            "name": "Mistral: Devstral 2 2512",
-            "context_length": 262144,
-            "prompt_per_mtok": 0.4,
-            "completion_per_mtok": 2.0,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "mistralai/ministral-14b-2512",
           "description": "",
           "metadata": {
@@ -1959,28 +1948,6 @@
             "context_length": 262144,
             "prompt_per_mtok": 0.075,
             "completion_per_mtok": 0.075,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "mistralai/mistral-large",
-          "description": "",
-          "metadata": {
-            "name": "Mistral Large",
-            "context_length": 128000,
-            "prompt_per_mtok": 2.0,
-            "completion_per_mtok": 6.0,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "mistralai/mistral-large-2407",
-          "description": "",
-          "metadata": {
-            "name": "Mistral Large 2407",
-            "context_length": 131072,
-            "prompt_per_mtok": 2.0,
-            "completion_per_mtok": 6.0,
             "curated_upstream": false
           }
         },
@@ -2051,17 +2018,6 @@
           }
         },
         {
-          "id": "mistralai/mistral-saba",
-          "description": "",
-          "metadata": {
-            "name": "Mistral: Saba",
-            "context_length": 32768,
-            "prompt_per_mtok": 0.2,
-            "completion_per_mtok": 0.6,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "mistralai/mistral-small-2603",
           "description": "",
           "metadata": {
@@ -2102,17 +2058,6 @@
             "context_length": 256000,
             "prompt_per_mtok": 0.075,
             "completion_per_mtok": 0.2,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "mistralai/mixtral-8x22b-instruct",
-          "description": "",
-          "metadata": {
-            "name": "Mistral: Mixtral 8x22B Instruct",
-            "context_length": 65536,
-            "prompt_per_mtok": 2.0,
-            "completion_per_mtok": 6.0,
             "curated_upstream": false
           }
         },
@@ -2167,7 +2112,7 @@
             "name": "MoonshotAI: Kimi K3.1 Pro",
             "context_length": 1048576,
             "prompt_per_mtok": 0.253,
-            "completion_per_mtok": 8.8,
+            "completion_per_mtok": 8.1,
             "curated_upstream": false
           }
         },
@@ -2267,39 +2212,6 @@
             "context_length": 1000000,
             "prompt_per_mtok": 0.0,
             "completion_per_mtok": 0.0,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "openai/gpt-3.5-turbo-0613",
-          "description": "",
-          "metadata": {
-            "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-            "context_length": 4095,
-            "prompt_per_mtok": 1.0,
-            "completion_per_mtok": 2.0,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "openai/gpt-3.5-turbo-16k",
-          "description": "",
-          "metadata": {
-            "name": "OpenAI: GPT-3.5 Turbo 16k",
-            "context_length": 16385,
-            "prompt_per_mtok": 3.0,
-            "completion_per_mtok": 4.0,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "openai/gpt-4",
-          "description": "",
-          "metadata": {
-            "name": "OpenAI: GPT-4",
-            "context_length": 8191,
-            "prompt_per_mtok": 30.0,
-            "completion_per_mtok": 60.0,
             "curated_upstream": false
           }
         },
@@ -3200,8 +3112,8 @@
           "metadata": {
             "name": "OpenAI: gpt-oss-20b",
             "context_length": 131072,
-            "prompt_per_mtok": 0.17,
-            "completion_per_mtok": 0.36,
+            "prompt_per_mtok": 0.03,
+            "completion_per_mtok": 0.13,
             "curated_upstream": false
           }
         },
@@ -3629,8 +3541,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.6 35B A3B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.095,
-            "completion_per_mtok": 0.71,
+            "prompt_per_mtok": 0.119,
+            "completion_per_mtok": 0.895,
             "curated_upstream": false
           }
         },
