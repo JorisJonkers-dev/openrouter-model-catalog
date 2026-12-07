@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T14:28:23Z",
+  "updated_at": "2026-12-07T17:07:04Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -251,8 +251,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0423",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.89,
-            "completion_per_mtok": 1.5069,
+            "prompt_per_mtok": 0.7877,
+            "completion_per_mtok": 1.564,
             "curated_upstream": true
           }
         },
@@ -262,7 +262,7 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0813",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.1307,
+            "prompt_per_mtok": 0.1401,
             "completion_per_mtok": 4.4,
             "curated_upstream": true
           }
@@ -351,8 +351,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.3 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 0.5,
+            "prompt_per_mtok": 0.0356,
+            "completion_per_mtok": 0.0815,
             "curated_upstream": true
           }
         },
@@ -962,13 +962,13 @@
           }
         },
         {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "description": "free",
+          "id": "baidu/ernie-5.5-flash-preview",
+          "description": "",
           "metadata": {
-            "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+            "name": "Baidu: ERNIE-5.5-Flash-Preview",
             "context_length": 1024000,
-            "prompt_per_mtok": 0.0,
-            "completion_per_mtok": 0.0,
+            "prompt_per_mtok": 0.28,
+            "completion_per_mtok": 1.13,
             "curated_upstream": false
           }
         },
@@ -1529,7 +1529,7 @@
             "name": "Google: Gemma 3 27B",
             "context_length": 131072,
             "prompt_per_mtok": 0.08,
-            "completion_per_mtok": 0.45,
+            "completion_per_mtok": 0.16,
             "curated_upstream": false
           }
         },
@@ -1539,8 +1539,8 @@
           "metadata": {
             "name": "Google: Gemma 4 26B A4B ",
             "context_length": 262144,
-            "prompt_per_mtok": 0.0675,
-            "completion_per_mtok": 0.225,
+            "prompt_per_mtok": 0.09,
+            "completion_per_mtok": 0.27,
             "curated_upstream": false
           }
         },
@@ -1638,8 +1638,8 @@
           "metadata": {
             "name": "inclusionAI: LingSante 3.1 Air VL",
             "context_length": 131072,
-            "prompt_per_mtok": 0.06,
-            "completion_per_mtok": 0.18,
+            "prompt_per_mtok": 0.12,
+            "completion_per_mtok": 0.36,
             "curated_upstream": false
           }
         },
@@ -1858,8 +1858,8 @@
           "metadata": {
             "name": "MiniMax: MiniMax M3.1 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 0.6,
+            "prompt_per_mtok": 0.075,
+            "completion_per_mtok": 0.3,
             "curated_upstream": false
           }
         },
@@ -3531,7 +3531,7 @@
             "name": "Qwen: Qwen3.6 27B",
             "context_length": 262144,
             "prompt_per_mtok": 0.25,
-            "completion_per_mtok": 2.0,
+            "completion_per_mtok": 2.43,
             "curated_upstream": false
           }
         },
@@ -3541,8 +3541,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.6 35B A3B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.119,
-            "completion_per_mtok": 0.895,
+            "prompt_per_mtok": 0.111,
+            "completion_per_mtok": 0.835,
             "curated_upstream": false
           }
         },
@@ -3827,8 +3827,8 @@
           "metadata": {
             "name": "Tencent: Hy3",
             "context_length": 262144,
-            "prompt_per_mtok": 0.132,
-            "completion_per_mtok": 0.528,
+            "prompt_per_mtok": 0.0825,
+            "completion_per_mtok": 0.33,
             "curated_upstream": false
           }
         },
@@ -4025,8 +4025,8 @@
           "metadata": {
             "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.25,
-            "completion_per_mtok": 0.5,
+            "prompt_per_mtok": 0.5,
+            "completion_per_mtok": 1.0,
             "curated_upstream": false
           }
         },
@@ -4300,8 +4300,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Pro Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.1307,
-            "completion_per_mtok": 4.4,
+            "prompt_per_mtok": 0.1399,
+            "completion_per_mtok": 0.4198,
             "curated_upstream": false
           }
         },
