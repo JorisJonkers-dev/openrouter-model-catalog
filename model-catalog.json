@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T19:01:15Z",
+  "updated_at": "2026-12-10T20:56:34Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 418
+        "count": 417
       },
       "models": [
         {
@@ -251,8 +251,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0423",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.737,
-            "completion_per_mtok": 1.5075,
+            "prompt_per_mtok": 0.6643,
+            "completion_per_mtok": 1.5581,
             "curated_upstream": true
           }
         },
@@ -262,8 +262,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0813",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.1294,
-            "completion_per_mtok": 4.4,
+            "prompt_per_mtok": 0.55,
+            "completion_per_mtok": 2.0,
             "curated_upstream": true
           }
         },
@@ -284,8 +284,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.02,
-            "completion_per_mtok": 0.2,
+            "prompt_per_mtok": 0.045,
+            "completion_per_mtok": 0.25,
             "curated_upstream": true
           }
         },
@@ -351,8 +351,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.3 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.042,
-            "completion_per_mtok": 0.184,
+            "prompt_per_mtok": 0.105,
+            "completion_per_mtok": 0.34,
             "curated_upstream": true
           }
         },
@@ -1550,8 +1550,8 @@
           "metadata": {
             "name": "Google: Gemma 4 26B A4B ",
             "context_length": 262144,
-            "prompt_per_mtok": 0.09,
-            "completion_per_mtok": 0.27,
+            "prompt_per_mtok": 0.0765,
+            "completion_per_mtok": 0.2295,
             "curated_upstream": false
           }
         },
@@ -1670,7 +1670,7 @@
           "description": "",
           "metadata": {
             "name": "inclusionAI: Ling 3.2 Flash",
-            "context_length": 262144,
+            "context_length": 1048576,
             "prompt_per_mtok": 0.3,
             "completion_per_mtok": 0.9,
             "curated_upstream": false
@@ -2232,8 +2232,8 @@
           "metadata": {
             "name": "NVIDIA: Nemotron 3 Ultra",
             "context_length": 262144,
-            "prompt_per_mtok": 0.6,
-            "completion_per_mtok": 2.4,
+            "prompt_per_mtok": 0.3,
+            "completion_per_mtok": 1.2,
             "curated_upstream": false
           }
         },
@@ -2243,8 +2243,8 @@
           "metadata": {
             "name": "NVIDIA: Nemotron 3.5 Lightning",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.06,
-            "completion_per_mtok": 0.16,
+            "prompt_per_mtok": 0.025,
+            "completion_per_mtok": 0.1,
             "curated_upstream": false
           }
         },
@@ -3283,17 +3283,6 @@
           }
         },
         {
-          "id": "particle-ai/particle-1:free",
-          "description": "free",
-          "metadata": {
-            "name": "Particle AI: Particle-1 (free)",
-            "context_length": 1048576,
-            "prompt_per_mtok": 0.0,
-            "completion_per_mtok": 0.0,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "perceptron/perceptron-mk1.5",
           "description": "",
           "metadata": {
@@ -3541,8 +3530,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.5 397B A17B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.5,
-            "completion_per_mtok": 3.6,
+            "prompt_per_mtok": 0.45,
+            "completion_per_mtok": 3.0,
             "curated_upstream": false
           }
         },
@@ -3948,8 +3937,8 @@
           "metadata": {
             "name": "Thinking Machines: Inkling",
             "context_length": 1048576,
-            "prompt_per_mtok": 1.0,
-            "completion_per_mtok": 4.05,
+            "prompt_per_mtok": 1.25,
+            "completion_per_mtok": 5.0625,
             "curated_upstream": false
           }
         },
@@ -4410,8 +4399,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Pro Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.1294,
-            "completion_per_mtok": 4.4,
+            "prompt_per_mtok": 0.1386,
+            "completion_per_mtok": 0.4158,
             "curated_upstream": false
           }
         },
@@ -4487,8 +4476,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.1453,
-            "completion_per_mtok": 12.2894,
+            "prompt_per_mtok": 0.192,
+            "completion_per_mtok": 15.9,
             "curated_upstream": false
           }
         },
@@ -4586,7 +4575,7 @@
           "metadata": {
             "name": "Z.ai: GLM Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.0399,
+            "prompt_per_mtok": 0.0356,
             "completion_per_mtok": 0.0784,
             "curated_upstream": false
           }
