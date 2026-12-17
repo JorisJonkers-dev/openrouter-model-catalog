@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:01:21Z",
+  "updated_at": "2026-12-17T11:43:49Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 414
+        "count": 413
       },
       "models": [
         {
@@ -251,8 +251,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0423",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.8468,
-            "completion_per_mtok": 1.5228,
+            "prompt_per_mtok": 0.8882,
+            "completion_per_mtok": 1.5082,
             "curated_upstream": true
           }
         },
@@ -284,8 +284,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 0.6,
+            "prompt_per_mtok": 0.034,
+            "completion_per_mtok": 0.46,
             "curated_upstream": true
           }
         },
@@ -1132,8 +1132,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V3.2",
             "context_length": 163840,
-            "prompt_per_mtok": 0.28,
-            "completion_per_mtok": 0.42,
+            "prompt_per_mtok": 0.26,
+            "completion_per_mtok": 0.38,
             "curated_upstream": false
           }
         },
@@ -1924,8 +1924,8 @@
           "metadata": {
             "name": "MiniMax: MiniMax M3.1 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.075,
-            "completion_per_mtok": 0.3,
+            "prompt_per_mtok": 0.15,
+            "completion_per_mtok": 0.6,
             "curated_upstream": false
           }
         },
@@ -2177,7 +2177,7 @@
           "metadata": {
             "name": "MoonshotAI: Kimi K3.1 Pro",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.21,
+            "prompt_per_mtok": 0.207,
             "completion_per_mtok": 8.1,
             "curated_upstream": false
           }
@@ -2243,8 +2243,8 @@
           "metadata": {
             "name": "NVIDIA: Nemotron 3 Ultra",
             "context_length": 262144,
-            "prompt_per_mtok": 0.5,
-            "completion_per_mtok": 2.2,
+            "prompt_per_mtok": 0.3,
+            "completion_per_mtok": 1.2,
             "curated_upstream": false
           }
         },
@@ -3376,7 +3376,7 @@
           "metadata": {
             "name": "Qwen: Qwen3 Next 80B A3B Instruct",
             "context_length": 262144,
-            "prompt_per_mtok": 0.09,
+            "prompt_per_mtok": 0.1,
             "completion_per_mtok": 1.1,
             "curated_upstream": false
           }
@@ -3387,8 +3387,8 @@
           "metadata": {
             "name": "Qwen: Qwen3 VL 235B A22B Instruct",
             "context_length": 262144,
-            "prompt_per_mtok": 0.2,
-            "completion_per_mtok": 0.88,
+            "prompt_per_mtok": 0.21,
+            "completion_per_mtok": 1.9,
             "curated_upstream": false
           }
         },
@@ -3464,8 +3464,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.5 397B A17B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.6,
-            "completion_per_mtok": 3.6,
+            "prompt_per_mtok": 0.45,
+            "completion_per_mtok": 3.0,
             "curated_upstream": false
           }
         },
@@ -3657,17 +3657,6 @@
           }
         },
         {
-          "id": "qwen/qwen3.8-flash-next",
-          "description": "",
-          "metadata": {
-            "name": "Qwen: Qwen3.8 Flash Next",
-            "context_length": 262144,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 0.5,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "qwen/qwen3.8-max-0902:batch",
           "description": "",
           "metadata": {
@@ -3706,8 +3695,8 @@
           "metadata": {
             "name": "Qwen: Qwen4 35B A3B",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.024,
-            "completion_per_mtok": 0.144,
+            "prompt_per_mtok": 0.02,
+            "completion_per_mtok": 0.15,
             "curated_upstream": false
           }
         },
@@ -3761,8 +3750,8 @@
           "metadata": {
             "name": "Reflection: Beam 1.0 501B A23B",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.3,
-            "completion_per_mtok": 1.0,
+            "prompt_per_mtok": 0.125,
+            "completion_per_mtok": 0.4,
             "curated_upstream": false
           }
         },
@@ -4333,8 +4322,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 0.6,
+            "prompt_per_mtok": 0.034,
+            "completion_per_mtok": 0.46,
             "curated_upstream": false
           }
         },
@@ -4443,7 +4432,7 @@
           "metadata": {
             "name": "MoonshotAI: Kimi Pro Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.21,
+            "prompt_per_mtok": 0.207,
             "completion_per_mtok": 8.1,
             "curated_upstream": false
           }
