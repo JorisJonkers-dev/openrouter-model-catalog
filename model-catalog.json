@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T11:43:49Z",
+  "updated_at": "2026-12-18T11:24:24Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 413
+        "count": 414
       },
       "models": [
         {
@@ -285,7 +285,7 @@
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
             "context_length": 1048576,
             "prompt_per_mtok": 0.034,
-            "completion_per_mtok": 0.46,
+            "completion_per_mtok": 0.5,
             "curated_upstream": true
           }
         },
@@ -295,8 +295,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.045,
-            "completion_per_mtok": 0.25,
+            "prompt_per_mtok": 0.1,
+            "completion_per_mtok": 0.4,
             "curated_upstream": true
           }
         },
@@ -362,8 +362,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.3 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.074,
-            "completion_per_mtok": 0.24,
+            "prompt_per_mtok": 0.042,
+            "completion_per_mtok": 0.184,
             "curated_upstream": true
           }
         },
@@ -445,17 +445,6 @@
           }
         },
         {
-          "id": "meta/muse-spark-1.3-contributor",
-          "description": "",
-          "metadata": {
-            "name": "Meta: Muse Spark 1.3 Contributor",
-            "context_length": 1048576,
-            "prompt_per_mtok": 0.1,
-            "completion_per_mtok": 0.2,
-            "curated_upstream": true
-          }
-        },
-        {
           "id": "sakana/fugu-ultra",
           "description": "",
           "metadata": {
@@ -483,8 +472,8 @@
           "metadata": {
             "name": "Amazon Ergo",
             "context_length": 1048576,
-            "prompt_per_mtok": 1.0,
-            "completion_per_mtok": 3.0,
+            "prompt_per_mtok": 0.78,
+            "completion_per_mtok": 2.34,
             "curated_upstream": true
           }
         },
@@ -582,8 +571,8 @@
           "metadata": {
             "name": "Amazon Ergo (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.6375,
-            "completion_per_mtok": 1.9875,
+            "prompt_per_mtok": 0.85,
+            "completion_per_mtok": 2.65,
             "curated_upstream": false
           }
         },
@@ -1077,8 +1066,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V3",
             "context_length": 163840,
-            "prompt_per_mtok": 0.2574,
-            "completion_per_mtok": 1.0287,
+            "prompt_per_mtok": 0.32,
+            "completion_per_mtok": 0.89,
             "curated_upstream": false
           }
         },
@@ -1211,6 +1200,17 @@
             "context_length": 1048576,
             "prompt_per_mtok": 0.3,
             "completion_per_mtok": 1.2,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "description": "",
+          "metadata": {
+            "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+            "context_length": 1048576,
+            "prompt_per_mtok": 0.6,
+            "completion_per_mtok": 1.45,
             "curated_upstream": false
           }
         },
@@ -1572,8 +1572,8 @@
           "metadata": {
             "name": "Google: Gemma 4 26B A4B ",
             "context_length": 262144,
-            "prompt_per_mtok": 0.09,
-            "completion_per_mtok": 0.27,
+            "prompt_per_mtok": 0.0329,
+            "completion_per_mtok": 0.1206,
             "curated_upstream": false
           }
         },
@@ -1594,8 +1594,8 @@
           "metadata": {
             "name": "Google: Gemma 4 26B A4B  (TEE)",
             "context_length": 262144,
-            "prompt_per_mtok": 0.032,
-            "completion_per_mtok": 0.117,
+            "prompt_per_mtok": 0.04,
+            "completion_per_mtok": 0.146,
             "curated_upstream": false
           }
         },
@@ -1627,8 +1627,8 @@
           "metadata": {
             "name": "Google: Gemma 4 31B (TEE)",
             "context_length": 131072,
-            "prompt_per_mtok": 0.096,
-            "completion_per_mtok": 0.296,
+            "prompt_per_mtok": 0.12,
+            "completion_per_mtok": 0.37,
             "curated_upstream": false
           }
         },
@@ -1864,17 +1864,6 @@
           }
         },
         {
-          "id": "meta/muse-spark-1.2-contributor",
-          "description": "",
-          "metadata": {
-            "name": "Meta: Muse Spark 1.2 Contributor",
-            "context_length": 1048576,
-            "prompt_per_mtok": 0.1,
-            "completion_per_mtok": 0.2,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "meta/muse-spark-open",
           "description": "",
           "metadata": {
@@ -1945,7 +1934,7 @@
           "description": "",
           "metadata": {
             "name": "MiniMax: MiniMax M4",
-            "context_length": 1000000,
+            "context_length": 1048576,
             "prompt_per_mtok": 0.8,
             "completion_per_mtok": 3.1,
             "curated_upstream": false
@@ -2014,6 +2003,28 @@
             "context_length": 262144,
             "prompt_per_mtok": 0.075,
             "completion_per_mtok": 0.075,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "mistralai/mistral-5-flash",
+          "description": "",
+          "metadata": {
+            "name": "Mistral: Mistral 5 Flash",
+            "context_length": 1048576,
+            "prompt_per_mtok": 0.084,
+            "completion_per_mtok": 0.24,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "mistralai/mistral-5-nano",
+          "description": "",
+          "metadata": {
+            "name": "Mistral: Mistral 5 Nano",
+            "context_length": 1048576,
+            "prompt_per_mtok": 0.042,
+            "completion_per_mtok": 0.12,
             "curated_upstream": false
           }
         },
@@ -3442,8 +3453,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.5-27B (TEE)",
             "context_length": 262144,
-            "prompt_per_mtok": 0.18,
-            "completion_per_mtok": 1.5,
+            "prompt_per_mtok": 0.225,
+            "completion_per_mtok": 1.88,
             "curated_upstream": false
           }
         },
@@ -3519,7 +3530,7 @@
           "metadata": {
             "name": "Qwen: Qwen3.6 27B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.32,
+            "prompt_per_mtok": 0.45,
             "completion_per_mtok": 3.2,
             "curated_upstream": false
           }
@@ -3530,8 +3541,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.6 27B (TEE)",
             "context_length": 262144,
-            "prompt_per_mtok": 0.249,
-            "completion_per_mtok": 2.43,
+            "prompt_per_mtok": 0.31,
+            "completion_per_mtok": 3.04,
             "curated_upstream": false
           }
         },
@@ -3541,8 +3552,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.6 35B A3B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.12,
-            "completion_per_mtok": 0.9,
+            "prompt_per_mtok": 0.117,
+            "completion_per_mtok": 0.878,
             "curated_upstream": false
           }
         },
@@ -3629,8 +3640,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.8 27B",
             "context_length": 1024000,
-            "prompt_per_mtok": 0.035,
-            "completion_per_mtok": 1.5,
+            "prompt_per_mtok": 0.04,
+            "completion_per_mtok": 1.35,
             "curated_upstream": false
           }
         },
@@ -3651,8 +3662,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.8 27B (TEE)",
             "context_length": 262144,
-            "prompt_per_mtok": 0.06,
-            "completion_per_mtok": 1.25,
+            "prompt_per_mtok": 0.075,
+            "completion_per_mtok": 1.56,
             "curated_upstream": false
           }
         },
@@ -3695,8 +3706,8 @@
           "metadata": {
             "name": "Qwen: Qwen4 35B A3B",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.02,
-            "completion_per_mtok": 0.15,
+            "prompt_per_mtok": 0.06,
+            "completion_per_mtok": 0.36,
             "curated_upstream": false
           }
         },
@@ -3706,8 +3717,8 @@
           "metadata": {
             "name": "Qwen: Qwen4 35B A3B (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.029,
-            "completion_per_mtok": 0.175,
+            "prompt_per_mtok": 0.036,
+            "completion_per_mtok": 0.22,
             "curated_upstream": false
           }
         },
@@ -3728,8 +3739,8 @@
           "metadata": {
             "name": "RadixArk: DaisyRose 27B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 1.875,
+            "prompt_per_mtok": 0.2,
+            "completion_per_mtok": 2.5,
             "curated_upstream": false
           }
         },
@@ -3882,8 +3893,8 @@
           "metadata": {
             "name": "Thinking Machines: Inkling 2 Mini",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.075,
-            "completion_per_mtok": 0.3,
+            "prompt_per_mtok": 0.0248,
+            "completion_per_mtok": 0.099,
             "curated_upstream": false
           }
         },
@@ -3893,8 +3904,8 @@
           "metadata": {
             "name": "Thinking Machines: Inkling 2 Mini (TEE)",
             "context_length": 262144,
-            "prompt_per_mtok": 0.0241,
-            "completion_per_mtok": 0.0965,
+            "prompt_per_mtok": 0.06,
+            "completion_per_mtok": 0.24,
             "curated_upstream": false
           }
         },
@@ -4113,8 +4124,8 @@
           "metadata": {
             "name": "Z.ai: GLM 4.7",
             "context_length": 202752,
-            "prompt_per_mtok": 0.4,
-            "completion_per_mtok": 1.75,
+            "prompt_per_mtok": 0.6,
+            "completion_per_mtok": 2.2,
             "curated_upstream": false
           }
         },
@@ -4323,7 +4334,7 @@
             "name": "DeepSeek: DeepSeek Flash Latest",
             "context_length": 1048576,
             "prompt_per_mtok": 0.034,
-            "completion_per_mtok": 0.46,
+            "completion_per_mtok": 0.5,
             "curated_upstream": false
           }
         },
@@ -4333,8 +4344,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.3,
-            "completion_per_mtok": 1.2,
+            "prompt_per_mtok": 0.6,
+            "completion_per_mtok": 1.45,
             "curated_upstream": false
           }
         },
@@ -4520,8 +4531,8 @@
           "metadata": {
             "name": "Z.ai: GLM Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.074,
-            "completion_per_mtok": 0.24,
+            "prompt_per_mtok": 0.042,
+            "completion_per_mtok": 0.184,
             "curated_upstream": false
           }
         },
