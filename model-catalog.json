@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:05:31Z",
+  "updated_at": "2026-12-22T12:45:36Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 425
+        "count": 431
       },
       "models": [
         {
@@ -26,10 +26,10 @@
           }
         },
         {
-          "id": "anthropic/claude-opus-5.5",
+          "id": "anthropic/claude-opus-5.6",
           "description": "",
           "metadata": {
-            "name": "Anthropic: Claude Opus 5.5",
+            "name": "Anthropic: Claude Opus 5.6",
             "context_length": 1000000,
             "prompt_per_mtok": 4.0,
             "completion_per_mtok": 20.0,
@@ -37,10 +37,10 @@
           }
         },
         {
-          "id": "anthropic/claude-sonnet-5.5",
+          "id": "anthropic/claude-sonnet-5.6",
           "description": "",
           "metadata": {
-            "name": "Anthropic: Claude Sonnet 5.5",
+            "name": "Anthropic: Claude Sonnet 5.6",
             "context_length": 1000000,
             "prompt_per_mtok": 2.0,
             "completion_per_mtok": 10.0,
@@ -296,7 +296,7 @@
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
             "context_length": 1048576,
             "prompt_per_mtok": 0.034,
-            "completion_per_mtok": 0.6,
+            "completion_per_mtok": 0.46,
             "curated_upstream": true
           }
         },
@@ -373,8 +373,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.3 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.042,
-            "completion_per_mtok": 0.184,
+            "prompt_per_mtok": 0.11,
+            "completion_per_mtok": 0.6,
             "curated_upstream": true
           }
         },
@@ -582,8 +582,8 @@
           "metadata": {
             "name": "Amazon Ergo (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.5,
-            "completion_per_mtok": 1.5,
+            "prompt_per_mtok": 0.403,
+            "completion_per_mtok": 1.225,
             "curated_upstream": false
           }
         },
@@ -885,6 +885,17 @@
           }
         },
         {
+          "id": "anthropic/claude-opus-5.5",
+          "description": "",
+          "metadata": {
+            "name": "Anthropic: Claude Opus 5.5",
+            "context_length": 1000000,
+            "prompt_per_mtok": 4.0,
+            "completion_per_mtok": 20.0,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "anthropic/claude-opus-5.5:batch",
           "description": "",
           "metadata": {
@@ -944,6 +955,17 @@
           "description": "",
           "metadata": {
             "name": "Anthropic: Claude Sonnet 5",
+            "context_length": 1000000,
+            "prompt_per_mtok": 2.0,
+            "completion_per_mtok": 10.0,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "anthropic/claude-sonnet-5.5",
+          "description": "",
+          "metadata": {
+            "name": "Anthropic: Claude Sonnet 5.5",
             "context_length": 1000000,
             "prompt_per_mtok": 2.0,
             "completion_per_mtok": 10.0,
@@ -1232,7 +1254,7 @@
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
             "context_length": 1048576,
             "prompt_per_mtok": 0.045,
-            "completion_per_mtok": 0.191,
+            "completion_per_mtok": 0.194,
             "curated_upstream": false
           }
         },
@@ -2260,6 +2282,17 @@
           }
         },
         {
+          "id": "moonshotai/kimi-k3.1-pro:tee",
+          "description": "",
+          "metadata": {
+            "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+            "context_length": 1048576,
+            "prompt_per_mtok": 4.0,
+            "completion_per_mtok": 20.0,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "moonshotai/kimi-k3:batch",
           "description": "",
           "metadata": {
@@ -3200,8 +3233,8 @@
           "metadata": {
             "name": "OpenAI: gpt-oss-120b",
             "context_length": 131072,
-            "prompt_per_mtok": 0.037,
-            "completion_per_mtok": 0.17,
+            "prompt_per_mtok": 0.09,
+            "completion_per_mtok": 0.36,
             "curated_upstream": false
           }
         },
@@ -3301,6 +3334,17 @@
             "context_length": 1048576,
             "prompt_per_mtok": 0.07,
             "completion_per_mtok": 0.5,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "particle-ai/particle-1:free",
+          "description": "free",
+          "metadata": {
+            "name": "Particle AI: Particle-1 (free)",
+            "context_length": 1048576,
+            "prompt_per_mtok": 0.0,
+            "completion_per_mtok": 0.0,
             "curated_upstream": false
           }
         },
@@ -3965,6 +4009,17 @@
           }
         },
         {
+          "id": "subquadratic/subq-savant-1.5",
+          "description": "",
+          "metadata": {
+            "name": "Subquadratic: SubQ Savant 1.5",
+            "context_length": 4194304,
+            "prompt_per_mtok": 0.05,
+            "completion_per_mtok": 0.25,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "tencent/hy4",
           "description": "",
           "metadata": {
@@ -4433,7 +4488,7 @@
             "name": "DeepSeek: DeepSeek Flash Latest",
             "context_length": 1048576,
             "prompt_per_mtok": 0.034,
-            "completion_per_mtok": 0.6,
+            "completion_per_mtok": 0.46,
             "curated_upstream": false
           }
         },
@@ -4559,6 +4614,17 @@
           }
         },
         {
+          "id": "~moonshotai/kimi-pro-latest:tee",
+          "description": "",
+          "metadata": {
+            "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+            "context_length": 1048576,
+            "prompt_per_mtok": 4.0,
+            "completion_per_mtok": 20.0,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "~openai/gpt-astra-latest",
           "description": "",
           "metadata": {
@@ -4641,8 +4707,8 @@
           "metadata": {
             "name": "Z.ai: GLM Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.042,
-            "completion_per_mtok": 0.184,
+            "prompt_per_mtok": 0.11,
+            "completion_per_mtok": 0.6,
             "curated_upstream": false
           }
         },
