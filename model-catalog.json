@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:45:36Z",
+  "updated_at": "2026-12-23T12:23:21Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -295,8 +295,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.034,
-            "completion_per_mtok": 0.46,
+            "prompt_per_mtok": 0.019,
+            "completion_per_mtok": 0.13,
             "curated_upstream": true
           }
         },
@@ -373,8 +373,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.3 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.11,
-            "completion_per_mtok": 0.6,
+            "prompt_per_mtok": 0.075,
+            "completion_per_mtok": 0.25,
             "curated_upstream": true
           }
         },
@@ -582,8 +582,8 @@
           "metadata": {
             "name": "Amazon Ergo (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.403,
-            "completion_per_mtok": 1.225,
+            "prompt_per_mtok": 0.448,
+            "completion_per_mtok": 1.357,
             "curated_upstream": false
           }
         },
@@ -907,6 +907,17 @@
           }
         },
         {
+          "id": "anthropic/claude-opus-5.6:batch",
+          "description": "",
+          "metadata": {
+            "name": "Anthropic: Claude Opus 5.6 (batch)",
+            "context_length": 1000000,
+            "prompt_per_mtok": 2.0,
+            "completion_per_mtok": 10.0,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "anthropic/claude-opus-5:batch",
           "description": "",
           "metadata": {
@@ -977,6 +988,17 @@
           "description": "",
           "metadata": {
             "name": "Anthropic: Claude Sonnet 5.5 (batch)",
+            "context_length": 1000000,
+            "prompt_per_mtok": 1.0,
+            "completion_per_mtok": 5.0,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "anthropic/claude-sonnet-5.6:batch",
+          "description": "",
+          "metadata": {
+            "name": "Anthropic: Claude Sonnet 5.6 (batch)",
             "context_length": 1000000,
             "prompt_per_mtok": 1.0,
             "completion_per_mtok": 5.0,
@@ -1253,8 +1275,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.045,
-            "completion_per_mtok": 0.194,
+            "prompt_per_mtok": 0.026,
+            "completion_per_mtok": 0.098,
             "curated_upstream": false
           }
         },
@@ -1611,6 +1633,17 @@
           }
         },
         {
+          "id": "google/gemini-nano-banana-3:batch",
+          "description": "",
+          "metadata": {
+            "name": "Google: Nano Banana 3 (batch)",
+            "context_length": 131072,
+            "prompt_per_mtok": 0.75,
+            "completion_per_mtok": 3.75,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "google/gemma-3-12b-it",
           "description": "",
           "metadata": {
@@ -1706,17 +1739,6 @@
             "context_length": 131072,
             "prompt_per_mtok": 0.06,
             "completion_per_mtok": 0.15,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "inclusionai/ling-3.0-flash",
-          "description": "",
-          "metadata": {
-            "name": "inclusionAI: Ling 3.0 Flash",
-            "context_length": 262144,
-            "prompt_per_mtok": 0.021,
-            "completion_per_mtok": 0.063,
             "curated_upstream": false
           }
         },
@@ -2265,8 +2287,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi K3.1 Pro",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.2298,
-            "completion_per_mtok": 8.991,
+            "prompt_per_mtok": 0.3,
+            "completion_per_mtok": 8.0,
             "curated_upstream": false
           }
         },
@@ -2333,17 +2355,6 @@
             "context_length": 262144,
             "prompt_per_mtok": 0.6,
             "completion_per_mtok": 2.4,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "nvidia/nemotron-3-nano-30b-a3b",
-          "description": "",
-          "metadata": {
-            "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-            "context_length": 262144,
-            "prompt_per_mtok": 0.06,
-            "completion_per_mtok": 0.24,
             "curated_upstream": false
           }
         },
@@ -2870,8 +2881,8 @@
           "metadata": {
             "name": "OpenAI: GPT-5.6 Sol",
             "context_length": 1050000,
-            "prompt_per_mtok": 5.0,
-            "completion_per_mtok": 30.0,
+            "prompt_per_mtok": 5.5,
+            "completion_per_mtok": 33.0,
             "curated_upstream": false
           }
         },
@@ -3530,7 +3541,7 @@
           "metadata": {
             "name": "Qwen: Qwen3 Next 80B A3B Instruct",
             "context_length": 262144,
-            "prompt_per_mtok": 0.1,
+            "prompt_per_mtok": 0.09,
             "completion_per_mtok": 1.1,
             "curated_upstream": false
           }
@@ -3607,8 +3618,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.5-35B-A3B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.065,
-            "completion_per_mtok": 0.75,
+            "prompt_per_mtok": 0.15,
+            "completion_per_mtok": 1.0,
             "curated_upstream": false
           }
         },
@@ -3976,17 +3987,6 @@
           }
         },
         {
-          "id": "scaledown/toolcall-fast:free",
-          "description": "free",
-          "metadata": {
-            "name": "ScaleDown: Toolcall Fast (free)",
-            "context_length": 100000,
-            "prompt_per_mtok": 0.0,
-            "completion_per_mtok": 0.0,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "scaledown/toolcall:free",
           "description": "free",
           "metadata": {
@@ -4058,8 +4058,8 @@
           "metadata": {
             "name": "Thinking Machines: Inkling 2 Mini",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.0248,
-            "completion_per_mtok": 0.099,
+            "prompt_per_mtok": 0.06,
+            "completion_per_mtok": 0.24,
             "curated_upstream": false
           }
         },
@@ -4487,8 +4487,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.034,
-            "completion_per_mtok": 0.46,
+            "prompt_per_mtok": 0.019,
+            "completion_per_mtok": 0.13,
             "curated_upstream": false
           }
         },
@@ -4608,8 +4608,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi Pro Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.2298,
-            "completion_per_mtok": 8.991,
+            "prompt_per_mtok": 0.3,
+            "completion_per_mtok": 8.0,
             "curated_upstream": false
           }
         },
@@ -4707,8 +4707,8 @@
           "metadata": {
             "name": "Z.ai: GLM Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.11,
-            "completion_per_mtok": 0.6,
+            "prompt_per_mtok": 0.075,
+            "completion_per_mtok": 0.25,
             "curated_upstream": false
           }
         },
