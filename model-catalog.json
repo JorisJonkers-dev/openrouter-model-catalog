@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T12:23:21Z",
+  "updated_at": "2026-12-24T12:32:43Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 431
+        "count": 433
       },
       "models": [
         {
@@ -262,8 +262,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0423",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.8882,
-            "completion_per_mtok": 1.5082,
+            "prompt_per_mtok": 0.89,
+            "completion_per_mtok": 1.5016,
             "curated_upstream": true
           }
         },
@@ -295,8 +295,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.019,
-            "completion_per_mtok": 0.13,
+            "prompt_per_mtok": 0.02,
+            "completion_per_mtok": 0.1,
             "curated_upstream": true
           }
         },
@@ -582,8 +582,8 @@
           "metadata": {
             "name": "Amazon Ergo (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.448,
-            "completion_per_mtok": 1.357,
+            "prompt_per_mtok": 0.485,
+            "completion_per_mtok": 1.466,
             "curated_upstream": false
           }
         },
@@ -1264,8 +1264,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.3,
-            "completion_per_mtok": 1.2,
+            "prompt_per_mtok": 0.21,
+            "completion_per_mtok": 1.1,
             "curated_upstream": false
           }
         },
@@ -1275,8 +1275,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.026,
-            "completion_per_mtok": 0.098,
+            "prompt_per_mtok": 0.032,
+            "completion_per_mtok": 0.123,
             "curated_upstream": false
           }
         },
@@ -1286,8 +1286,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.55,
-            "completion_per_mtok": 1.4,
+            "prompt_per_mtok": 0.21,
+            "completion_per_mtok": 1.1,
             "curated_upstream": false
           }
         },
@@ -1847,8 +1847,8 @@
           "metadata": {
             "name": "Meta: Llama 3.1 8B Instruct",
             "context_length": 131072,
-            "prompt_per_mtok": 0.05,
-            "completion_per_mtok": 0.08,
+            "prompt_per_mtok": 0.02,
+            "completion_per_mtok": 0.04,
             "curated_upstream": false
           }
         },
@@ -3618,7 +3618,7 @@
           "metadata": {
             "name": "Qwen: Qwen3.5-35B-A3B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.15,
+            "prompt_per_mtok": 0.14,
             "completion_per_mtok": 1.0,
             "curated_upstream": false
           }
@@ -3987,6 +3987,17 @@
           }
         },
         {
+          "id": "scaledown/toolcall-fast",
+          "description": "",
+          "metadata": {
+            "name": "ScaleDown: Toolcall Fast",
+            "context_length": 100000,
+            "prompt_per_mtok": 0.04,
+            "completion_per_mtok": 0.0,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "scaledown/toolcall:free",
           "description": "free",
           "metadata": {
@@ -4036,8 +4047,19 @@
           "metadata": {
             "name": "Tencent: Hy4 flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.07,
-            "completion_per_mtok": 0.281,
+            "prompt_per_mtok": 0.035,
+            "completion_per_mtok": 0.1405,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "tencent/hy4.1-flash",
+          "description": "",
+          "metadata": {
+            "name": "Tencent: Hy4.1 flash",
+            "context_length": 1048576,
+            "prompt_per_mtok": 0.035,
+            "completion_per_mtok": 0.1405,
             "curated_upstream": false
           }
         },
@@ -4058,8 +4080,8 @@
           "metadata": {
             "name": "Thinking Machines: Inkling 2 Mini",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.06,
-            "completion_per_mtok": 0.24,
+            "prompt_per_mtok": 0.0248,
+            "completion_per_mtok": 0.099,
             "curated_upstream": false
           }
         },
@@ -4487,8 +4509,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.019,
-            "completion_per_mtok": 0.13,
+            "prompt_per_mtok": 0.02,
+            "completion_per_mtok": 0.1,
             "curated_upstream": false
           }
         },
@@ -4498,8 +4520,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.55,
-            "completion_per_mtok": 1.4,
+            "prompt_per_mtok": 0.21,
+            "completion_per_mtok": 1.1,
             "curated_upstream": false
           }
         },
