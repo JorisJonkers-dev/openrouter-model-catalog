@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T12:32:43Z",
+  "updated_at": "2026-12-25T12:18:18Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 433
+        "count": 432
       },
       "models": [
         {
@@ -263,7 +263,7 @@
             "name": "DeepSeek: DeepSeek V4 Pro 0423",
             "context_length": 1048576,
             "prompt_per_mtok": 0.89,
-            "completion_per_mtok": 1.5016,
+            "completion_per_mtok": 1.5069,
             "curated_upstream": true
           }
         },
@@ -273,8 +273,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0813",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.66,
-            "completion_per_mtok": 1.98,
+            "prompt_per_mtok": 1.32,
+            "completion_per_mtok": 3.96,
             "curated_upstream": true
           }
         },
@@ -295,8 +295,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.02,
-            "completion_per_mtok": 0.1,
+            "prompt_per_mtok": 0.013,
+            "completion_per_mtok": 0.21,
             "curated_upstream": true
           }
         },
@@ -361,8 +361,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.3",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.0774,
-            "completion_per_mtok": 1.554,
+            "prompt_per_mtok": 0.45,
+            "completion_per_mtok": 2.0,
             "curated_upstream": true
           },
           "default": true
@@ -1275,8 +1275,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.032,
-            "completion_per_mtok": 0.123,
+            "prompt_per_mtok": 0.025,
+            "completion_per_mtok": 0.15,
             "curated_upstream": false
           }
         },
@@ -1704,8 +1704,8 @@
           "metadata": {
             "name": "Google: Gemma 4 31B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.2,
-            "completion_per_mtok": 0.4,
+            "prompt_per_mtok": 0.069,
+            "completion_per_mtok": 0.115,
             "curated_upstream": false
           }
         },
@@ -2331,8 +2331,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi K3 (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 1.85,
-            "completion_per_mtok": 9.5,
+            "prompt_per_mtok": 2.3,
+            "completion_per_mtok": 12.0,
             "curated_upstream": false
           }
         },
@@ -4119,17 +4119,6 @@
           }
         },
         {
-          "id": "thinkingmachines/inkling-small",
-          "description": "",
-          "metadata": {
-            "name": "Thinking Machines: Inkling Small",
-            "context_length": 524288,
-            "prompt_per_mtok": 0.45,
-            "completion_per_mtok": 1.2,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "thinkingmachines/inkling-small:batch",
           "description": "",
           "metadata": {
@@ -4509,8 +4498,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.02,
-            "completion_per_mtok": 0.1,
+            "prompt_per_mtok": 0.013,
+            "completion_per_mtok": 0.21,
             "curated_upstream": false
           }
         },
@@ -4531,8 +4520,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Pro Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.66,
-            "completion_per_mtok": 1.98,
+            "prompt_per_mtok": 1.32,
+            "completion_per_mtok": 3.96,
             "curated_upstream": false
           }
         },
@@ -4619,8 +4608,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi Latest (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 1.85,
-            "completion_per_mtok": 9.5,
+            "prompt_per_mtok": 2.3,
+            "completion_per_mtok": 12.0,
             "curated_upstream": false
           }
         },
