@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T11:45:42Z",
+  "updated_at": "2026-12-27T11:51:02Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 434
+        "count": 439
       },
       "models": [
         {
@@ -306,8 +306,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.045,
-            "completion_per_mtok": 0.25,
+            "prompt_per_mtok": 0.04,
+            "completion_per_mtok": 0.3,
             "curated_upstream": true
           }
         },
@@ -593,8 +593,8 @@
           "metadata": {
             "name": "Amazon Ergo (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.85,
-            "completion_per_mtok": 2.65,
+            "prompt_per_mtok": 1.6,
+            "completion_per_mtok": 5.05,
             "curated_upstream": false
           }
         },
@@ -1204,6 +1204,17 @@
           }
         },
         {
+          "id": "deepseek/deepseek-v3.2:tee",
+          "description": "",
+          "metadata": {
+            "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+            "context_length": 163840,
+            "prompt_per_mtok": 1.42,
+            "completion_per_mtok": 4.7,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "deepseek/deepseek-v4-flash",
           "description": "",
           "metadata": {
@@ -1264,8 +1275,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.21,
-            "completion_per_mtok": 1.1,
+            "prompt_per_mtok": 0.3,
+            "completion_per_mtok": 1.2,
             "curated_upstream": false
           }
         },
@@ -1275,8 +1286,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.026,
-            "completion_per_mtok": 0.151,
+            "prompt_per_mtok": 0.02,
+            "completion_per_mtok": 0.115,
             "curated_upstream": false
           }
         },
@@ -1661,7 +1672,7 @@
             "name": "Google: Gemma 3 27B",
             "context_length": 131072,
             "prompt_per_mtok": 0.08,
-            "completion_per_mtok": 0.16,
+            "completion_per_mtok": 0.45,
             "curated_upstream": false
           }
         },
@@ -1726,8 +1737,8 @@
           "metadata": {
             "name": "Google: Gemma 4 31B (TEE)",
             "context_length": 262144,
-            "prompt_per_mtok": 0.096,
-            "completion_per_mtok": 0.296,
+            "prompt_per_mtok": 0.095,
+            "completion_per_mtok": 0.29,
             "curated_upstream": false
           }
         },
@@ -1912,6 +1923,17 @@
           "description": "",
           "metadata": {
             "name": "Meta: Muse Glimmer 1.5",
+            "context_length": 1048576,
+            "prompt_per_mtok": 0.29,
+            "completion_per_mtok": 1.2,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "meta/muse-glimmer-1.5:tee",
+          "description": "",
+          "metadata": {
+            "name": "Meta: Muse Glimmer 1.5 (TEE)",
             "context_length": 1048576,
             "prompt_per_mtok": 0.3,
             "completion_per_mtok": 1.2,
@@ -2194,6 +2216,17 @@
           }
         },
         {
+          "id": "mistralai/mistral-nemo:tee",
+          "description": "",
+          "metadata": {
+            "name": "Mistral: Mistral Nemo (TEE)",
+            "context_length": 131072,
+            "prompt_per_mtok": 0.03,
+            "completion_per_mtok": 0.03,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "mistralai/mistral-small-2603",
           "description": "",
           "metadata": {
@@ -2309,8 +2342,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 4.0,
-            "completion_per_mtok": 20.0,
+            "prompt_per_mtok": 2.7,
+            "completion_per_mtok": 13.5,
             "curated_upstream": false
           }
         },
@@ -2333,17 +2366,6 @@
             "context_length": 1048576,
             "prompt_per_mtok": 2.28,
             "completion_per_mtok": 11.4,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "moonshotai/kimi-k3:tee",
-          "description": "",
-          "metadata": {
-            "name": "MoonshotAI: Kimi K3 (TEE)",
-            "context_length": 1048576,
-            "prompt_per_mtok": 2.3,
-            "completion_per_mtok": 12.0,
             "curated_upstream": false
           }
         },
@@ -3272,6 +3294,17 @@
           }
         },
         {
+          "id": "openai/gpt-oss-120b:tee",
+          "description": "",
+          "metadata": {
+            "name": "OpenAI: gpt-oss-120b (TEE)",
+            "context_length": 131072,
+            "prompt_per_mtok": 0.12,
+            "completion_per_mtok": 0.5,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "openai/gpt-oss-20b",
           "description": "",
           "metadata": {
@@ -3486,8 +3519,19 @@
           "metadata": {
             "name": "Qwen: Qwen3 30B A3B Instruct 2507",
             "context_length": 262144,
-            "prompt_per_mtok": 0.1,
+            "prompt_per_mtok": 0.09,
             "completion_per_mtok": 0.3,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "description": "",
+          "metadata": {
+            "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+            "context_length": 262144,
+            "prompt_per_mtok": 0.1,
+            "completion_per_mtok": 0.32,
             "curated_upstream": false
           }
         },
@@ -3547,6 +3591,17 @@
           }
         },
         {
+          "id": "qwen/qwen3-coder-next:tee",
+          "description": "",
+          "metadata": {
+            "name": "Qwen: Qwen3 Coder Next (TEE)",
+            "context_length": 262144,
+            "prompt_per_mtok": 0.11,
+            "completion_per_mtok": 0.8,
+            "curated_upstream": false
+          }
+        },
+        {
           "id": "qwen/qwen3-next-80b-a3b-instruct",
           "description": "",
           "metadata": {
@@ -3576,6 +3631,17 @@
             "context_length": 262144,
             "prompt_per_mtok": 0.15,
             "completion_per_mtok": 0.6,
+            "curated_upstream": false
+          }
+        },
+        {
+          "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "description": "",
+          "metadata": {
+            "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+            "context_length": 262144,
+            "prompt_per_mtok": 0.17,
+            "completion_per_mtok": 0.65,
             "curated_upstream": false
           }
         },
@@ -3805,8 +3871,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.8 27B",
             "context_length": 1024000,
-            "prompt_per_mtok": 0.06,
-            "completion_per_mtok": 1.96,
+            "prompt_per_mtok": 0.04,
+            "completion_per_mtok": 2.3,
             "curated_upstream": false
           }
         },
@@ -4080,8 +4146,8 @@
           "metadata": {
             "name": "Tencent: Hy4.1 flash (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.15,
-            "completion_per_mtok": 0.6,
+            "prompt_per_mtok": 0.6,
+            "completion_per_mtok": 2.4,
             "curated_upstream": false
           }
         },
@@ -4344,8 +4410,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.1",
             "context_length": 204800,
-            "prompt_per_mtok": 0.966,
-            "completion_per_mtok": 3.036,
+            "prompt_per_mtok": 1.95,
+            "completion_per_mtok": 6.2,
             "curated_upstream": false
           }
         },
@@ -4355,8 +4421,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.1 (TEE)",
             "context_length": 202752,
-            "prompt_per_mtok": 1.25,
-            "completion_per_mtok": 4.0,
+            "prompt_per_mtok": 1.95,
+            "completion_per_mtok": 6.2,
             "curated_upstream": false
           }
         },
@@ -4625,17 +4691,6 @@
           }
         },
         {
-          "id": "~moonshotai/kimi-latest:tee",
-          "description": "",
-          "metadata": {
-            "name": "MoonshotAI: Kimi Latest (TEE)",
-            "context_length": 1048576,
-            "prompt_per_mtok": 2.3,
-            "completion_per_mtok": 12.0,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "~moonshotai/kimi-pro-latest",
           "description": "",
           "metadata": {
@@ -4652,8 +4707,8 @@
           "metadata": {
             "name": "MoonshotAI: Kimi Pro Latest (TEE)",
             "context_length": 1048576,
-            "prompt_per_mtok": 4.0,
-            "completion_per_mtok": 20.0,
+            "prompt_per_mtok": 2.7,
+            "completion_per_mtok": 13.5,
             "curated_upstream": false
           }
         },
