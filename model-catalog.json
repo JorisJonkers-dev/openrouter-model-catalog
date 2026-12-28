@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T11:51:02Z",
+  "updated_at": "2026-12-28T14:25:51Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -11,7 +11,7 @@
     "openrouter": {
       "metadata": {
         "scope": "full",
-        "count": 439
+        "count": 436
       },
       "models": [
         {
@@ -582,8 +582,8 @@
           "metadata": {
             "name": "Amazon Ergo (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.485,
-            "completion_per_mtok": 1.466,
+            "prompt_per_mtok": 0.5,
+            "completion_per_mtok": 1.337,
             "curated_upstream": false
           }
         },
@@ -771,17 +771,6 @@
             "context_length": 200000,
             "prompt_per_mtok": 15.0,
             "completion_per_mtok": 75.0,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "anthropic/claude-opus-4.1:batch",
-          "description": "",
-          "metadata": {
-            "name": "Anthropic: Claude Opus 4.1 (batch)",
-            "context_length": 200000,
-            "prompt_per_mtok": 7.5,
-            "completion_per_mtok": 37.5,
             "curated_upstream": false
           }
         },
@@ -1286,8 +1275,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.02,
-            "completion_per_mtok": 0.115,
+            "prompt_per_mtok": 0.024,
+            "completion_per_mtok": 0.143,
             "curated_upstream": false
           }
         },
@@ -1347,17 +1336,6 @@
           }
         },
         {
-          "id": "google/gemini-2.5-pro-preview",
-          "description": "",
-          "metadata": {
-            "name": "Google: Gemini 2.5 Pro Preview 06-05",
-            "context_length": 1048576,
-            "prompt_per_mtok": 1.25,
-            "completion_per_mtok": 10.0,
-            "curated_upstream": false
-          }
-        },
-        {
           "id": "google/gemini-3-flash-preview",
           "description": "",
           "metadata": {
@@ -1395,17 +1373,6 @@
           "description": "",
           "metadata": {
             "name": "Google: Gemini 3.1 Flash Lite",
-            "context_length": 1048576,
-            "prompt_per_mtok": 0.25,
-            "completion_per_mtok": 1.5,
-            "curated_upstream": false
-          }
-        },
-        {
-          "id": "google/gemini-3.1-flash-lite-preview",
-          "description": "",
-          "metadata": {
-            "name": "Google: Gemini 3.1 Flash Lite Preview",
             "context_length": 1048576,
             "prompt_per_mtok": 0.25,
             "completion_per_mtok": 1.5,
@@ -1682,8 +1649,8 @@
           "metadata": {
             "name": "Google: Gemma 4 26B A4B ",
             "context_length": 262144,
-            "prompt_per_mtok": 0.0562,
-            "completion_per_mtok": 0.1688,
+            "prompt_per_mtok": 0.075,
+            "completion_per_mtok": 0.225,
             "curated_upstream": false
           }
         },
@@ -1715,8 +1682,8 @@
           "metadata": {
             "name": "Google: Gemma 4 31B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.069,
-            "completion_per_mtok": 0.116,
+            "prompt_per_mtok": 0.085,
+            "completion_per_mtok": 0.142,
             "curated_upstream": false
           }
         },
@@ -1759,8 +1726,8 @@
           "metadata": {
             "name": "inclusionAI: Ling 3.1 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.075,
-            "completion_per_mtok": 0.225,
+            "prompt_per_mtok": 0.4,
+            "completion_per_mtok": 1.2,
             "curated_upstream": false
           }
         },
@@ -1924,7 +1891,7 @@
           "metadata": {
             "name": "Meta: Muse Glimmer 1.5",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.29,
+            "prompt_per_mtok": 0.3,
             "completion_per_mtok": 1.2,
             "curated_upstream": false
           }
@@ -2419,8 +2386,8 @@
           "metadata": {
             "name": "NVIDIA: Nemotron 3.5 Lightning",
             "context_length": 262144,
-            "prompt_per_mtok": 0.025,
-            "completion_per_mtok": 0.1,
+            "prompt_per_mtok": 0.05,
+            "completion_per_mtok": 0.16,
             "curated_upstream": false
           }
         },
@@ -3871,8 +3838,8 @@
           "metadata": {
             "name": "Qwen: Qwen3.8 27B",
             "context_length": 1024000,
-            "prompt_per_mtok": 0.04,
-            "completion_per_mtok": 2.3,
+            "prompt_per_mtok": 0.06,
+            "completion_per_mtok": 1.96,
             "curated_upstream": false
           }
         },
