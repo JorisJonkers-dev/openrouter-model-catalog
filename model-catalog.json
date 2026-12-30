@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T13:36:36Z",
+  "updated_at": "2026-12-30T12:54:17Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -262,8 +262,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4 Pro 0423",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.89,
-            "completion_per_mtok": 1.5069,
+            "prompt_per_mtok": 0.9,
+            "completion_per_mtok": 1.7,
             "curated_upstream": true
           }
         },
@@ -295,8 +295,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.015,
-            "completion_per_mtok": 0.06,
+            "prompt_per_mtok": 0.15,
+            "completion_per_mtok": 0.6,
             "curated_upstream": true
           }
         },
@@ -361,8 +361,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.3",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.45,
-            "completion_per_mtok": 2.0,
+            "prompt_per_mtok": 0.0774,
+            "completion_per_mtok": 1.554,
             "curated_upstream": true
           },
           "default": true
@@ -582,8 +582,8 @@
           "metadata": {
             "name": "Amazon Ergo (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.5,
-            "completion_per_mtok": 1.337,
+            "prompt_per_mtok": 0.496,
+            "completion_per_mtok": 1.451,
             "curated_upstream": false
           }
         },
@@ -1275,8 +1275,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.038,
-            "completion_per_mtok": 0.135,
+            "prompt_per_mtok": 0.05,
+            "completion_per_mtok": 0.15,
             "curated_upstream": false
           }
         },
@@ -1649,8 +1649,8 @@
           "metadata": {
             "name": "Google: Gemma 4 26B A4B ",
             "context_length": 262144,
-            "prompt_per_mtok": 0.075,
-            "completion_per_mtok": 0.225,
+            "prompt_per_mtok": 0.0455,
+            "completion_per_mtok": 0.221,
             "curated_upstream": false
           }
         },
@@ -1682,8 +1682,8 @@
           "metadata": {
             "name": "Google: Gemma 4 31B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.083,
-            "completion_per_mtok": 0.139,
+            "prompt_per_mtok": 0.061,
+            "completion_per_mtok": 0.103,
             "curated_upstream": false
           }
         },
@@ -4091,8 +4091,8 @@
           "metadata": {
             "name": "Tencent: Hy4 flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.035,
-            "completion_per_mtok": 0.1405,
+            "prompt_per_mtok": 0.05,
+            "completion_per_mtok": 0.2,
             "curated_upstream": false
           }
         },
@@ -4399,8 +4399,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.2",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.62,
-            "completion_per_mtok": 2.42,
+            "prompt_per_mtok": 0.065,
+            "completion_per_mtok": 5.2,
             "curated_upstream": false
           }
         },
@@ -4553,8 +4553,8 @@
           "metadata": {
             "name": "DeepSeek: DeepSeek Flash Latest",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.015,
-            "completion_per_mtok": 0.06,
+            "prompt_per_mtok": 0.15,
+            "completion_per_mtok": 0.6,
             "curated_upstream": false
           }
         },
