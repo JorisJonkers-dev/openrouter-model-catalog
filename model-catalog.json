@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T13:43:37Z",
+  "updated_at": "2027-01-02T12:19:32Z",
   "metadata": {
     "generated_from": "https://openrouter.ai/api/v1/models",
     "curated_order_from": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/api/model-catalog.json",
@@ -1682,8 +1682,8 @@
           "metadata": {
             "name": "Google: Gemma 4 31B",
             "context_length": 262144,
-            "prompt_per_mtok": 0.059,
-            "completion_per_mtok": 0.098,
+            "prompt_per_mtok": 0.083,
+            "completion_per_mtok": 0.14,
             "curated_upstream": false
           }
         },
@@ -1825,8 +1825,8 @@
           "metadata": {
             "name": "Meta: Llama 3.1 8B Instruct",
             "context_length": 131072,
-            "prompt_per_mtok": 0.02,
-            "completion_per_mtok": 0.04,
+            "prompt_per_mtok": 0.05,
+            "completion_per_mtok": 0.08,
             "curated_upstream": false
           }
         },
@@ -2078,8 +2078,8 @@
           "metadata": {
             "name": "Mistral: Mistral 5 Flash",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.084,
-            "completion_per_mtok": 0.24,
+            "prompt_per_mtok": 0.168,
+            "completion_per_mtok": 0.48,
             "curated_upstream": false
           }
         },
@@ -2089,8 +2089,8 @@
           "metadata": {
             "name": "Mistral: Mistral 5 Nano",
             "context_length": 1048576,
-            "prompt_per_mtok": 0.042,
-            "completion_per_mtok": 0.12,
+            "prompt_per_mtok": 0.084,
+            "completion_per_mtok": 0.24,
             "curated_upstream": false
           }
         },
@@ -3508,8 +3508,8 @@
           "metadata": {
             "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
             "context_length": 262144,
-            "prompt_per_mtok": 0.07,
-            "completion_per_mtok": 0.28,
+            "prompt_per_mtok": 0.15,
+            "completion_per_mtok": 0.6,
             "curated_upstream": false
           }
         },
@@ -4355,8 +4355,8 @@
           "metadata": {
             "name": "Z.ai: GLM 5.1",
             "context_length": 204800,
-            "prompt_per_mtok": 1.95,
-            "completion_per_mtok": 6.2,
+            "prompt_per_mtok": 1.19,
+            "completion_per_mtok": 3.74,
             "curated_upstream": false
           }
         },
